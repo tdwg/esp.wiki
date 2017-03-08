@@ -1,8 +1,8 @@
 Welcome to the Paleo Interest Group Wiki!
 
-If you're new to the group and want to know more about our purpose check out the [Paleo Interest Group Charter](https://github.com/tdwg/paleo/blob/master/charter.md) and the [Paleo Interest Group README](https://github.com/tdwg/paleo/blob/master/README.md).
+If you're new to the group and want to know more about our purpose check out the [Paleo Interest Group Charter](https://github.com/tdwg/paleo/blob/master/charter.md) and the [Paleo Interest Group README](https://github.com/tdwg/paleo/blob/master/README.md). Also send me an email at denne.reed@gmail.com to add yourself to the groups mailing list.
 
-The group's GitHub page is focused on documenting common use case examples for how to apply TDWG metadata standards to paleobiology. The group focuses on two existing standards, Darwin Core and the Access to Biological Collections Data Extended For Geosciences (ABCDEFG).
+The Paleo Interest Group GitHub page is focused on documenting common use case examples for how to apply TDWG metadata standards to paleobiology. The group focuses on two existing standards, Darwin Core and the Access to Biological Collections Data Extended For Geosciences (ABCDEFG).
 
 The GitHub site is organized around use cases. Each use case gets a separate markup document on the Code tab. I have started the first use case as a partial example of the documentation. 
 
