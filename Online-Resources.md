@@ -11,5 +11,5 @@
 [Even Simple is Hard](https://docs.google.com/presentation/d/1Ia1eXmUM0a3u8IpLwqj-JUDmVC_NG78NP2uYTVDm3vE/edit#slide=id.g1cc849336f_0_128) by John Wieczorek, University of California Berkeley
 
 ##[iDIG Bio Paleo Digitization Working Group Webinars](https://www.idigbio.org/wiki/index.php/Paleo_Digitization_Working_Group)##
-[Digital Data Management for Paleobiology](https://idigbio.adobeconnect.com/_a1130716096/p73muemjlgn/?proto=true) by Denné Reed, University of Texas at Austin. (Requires installing Adobe Connect).
+[Digital Data Management for Paleobiology](https://idigbio.adobeconnect.com/_a1130716096/p73muemjlgn/?proto=true) by Denné Reed, University of Texas at Austin. (Requires installing Adobe Connect).  
 [Paleontological Resources Preservation Act (PRPA) of 2009, Scott Foss, Bureau of Land Management](https://idigbio.adobeconnect.com/_a1130716096/p4hcf8is01h/?proto=true).  by Scott Foss, Bureau of Land Management.
