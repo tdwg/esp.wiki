@@ -12,8 +12,8 @@ The Projects tab tracks the progress of each use case, the issues related to eac
 
 This Wiki provides general updates and information about the group's progress.
 
-How to Contribute.
-1. Propose a use case. Is there a situation in paleobiology for which you'd like to use metadata standards and for which you'd like some guidance? You can contribute use cases by sending a pull request to modify the source code of the documentation repository.  Or if you're unfamiliar with pull requests, just send me an email at denne.reed@gmail.com and I'll be happy to review and post the use case.
-2. Comment on any of the issues. If you have suggestion or ideas on how metadata standards should be applied under each use case add your thoughts to the threaded discussion for each issue.
-3. Attend the TDWG conference working group meetings. The next meeting will be held in Ottawa, CA October 1-6.
+*How to Contribute:*  
+1. Propose a use case. Is there a situation in paleobiology for which you'd like to use metadata standards and for which you'd like some guidance? You can contribute use cases by sending a pull request to modify the source code of the documentation repository.  Or if you're unfamiliar with pull requests, just send me an email at denne.reed@gmail.com and I'll be happy to review and post the use case.  
+2. Comment on any of the issues. If you have suggestion or ideas on how metadata standards should be applied under each use case add your thoughts to the threaded discussion for each issue.  
+3. Attend the TDWG conference working group meetings. The next meeting will be held in Ottawa, CA October 1-6.  
 
