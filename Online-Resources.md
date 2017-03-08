@@ -10,4 +10,4 @@
 [Darwin Core Hour Presentation #1](https://vimeo.com/album/4407185/video/203288520) by John Wieczorek.  
 
 ##iDIG Bio Webinars##
-[Digital Data Management for Paleobiology](https://www.idigbio.org/wiki/index.php/Paleo_Digitization_Working_Group) by Denné Reed
+[Digital Data Management for Paleobiology](https://idigbio.adobeconnect.com/_a1130716096/p73muemjlgn/?proto=true) by Denné Reed
