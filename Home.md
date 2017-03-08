@@ -4,7 +4,7 @@ If you're new to the group and want to know more about our purpose check out the
 
 The Paleo Interest Group GitHub page is focused on documenting common use case examples for how to apply TDWG metadata standards to paleobiology. The group focuses on two existing standards, [Darwin Core](http://rs.tdwg.org/dwc/terms/) and the [Access to Biological Collections Data Extended For Geosciences (ABCDEFG)](http://www.geocase.eu/efg).
 
-The GitHub site is organized around use cases. Each use case gets a separate markup document on the Code tab. I have started the first use case as a partial example of the documentation. What we need now is for the Paleo community to submite, comment and review the use cases!
+The GitHub site is organized around use cases. Each use case gets a separate markup document on the Code tab. I have started the first use case as a partial example of the documentation. What we need now is for the Paleo community to submit, comment and review the use cases!
 
 Questions and comments that arise in the use case are added as [Issues](https://github.com/tdwg/paleo/issues) to be resolved. Issues may apply to more than one use case.
 
