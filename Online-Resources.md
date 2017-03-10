@@ -5,6 +5,8 @@
 [Darwin Core Extensions](http://tools.gbif.org/dwca-validator/extensions.do)  
 [Darwin Core Questions & Answer site](https://github.com/tdwg/dwc-qa)  
 [TDWG content discussion list](http://lists.tdwg.org/mailman/listinfo/tdwg-content)   
+
+##Software Projects## 
 [Symbiota software project](http://symbiota.org/docs/)   
 [Specify software project](http://specifyx.specifysoftware.org/)   
 
