@@ -4,9 +4,9 @@
 [History of Biodiversity Informatics](https://tinurl.com/jbt77c2)   
 [Darwin Core Extensions](http://tools.gbif.org/dwca-validator/extensions.do)  
 [Darwin Core Questions & Answer site](https://github.com/tdwg/dwc-qa)  
-[TDWG content discussion list](http://lists.tdwg.org/mailman/listinfo/tdwg-content)
-[Symbiota software project](http://symbiota.org/docs/)
-[Specify software project](http://specifyx.specifysoftware.org/)
+[TDWG content discussion list](http://lists.tdwg.org/mailman/listinfo/tdwg-content)   
+[Symbiota software project](http://symbiota.org/docs/)   
+[Specify software project](http://specifyx.specifysoftware.org/)   
 
 ##[Darwinn Core Hour Webinars](https://github.com/tdwg/dwc-qa/wiki/Webinars)##
 [#1 -Introduction to Darwin Core](https://vimeo.com/album/4407185/video/203288520) by John Wieczorek, University of California Berkeley.  
