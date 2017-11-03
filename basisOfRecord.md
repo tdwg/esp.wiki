@@ -16,3 +16,5 @@ PreservedSpecimen may also be an appropriate entry for paleobiological Occurrenc
 MaterialSample is appropriate for Occurrence records referring to samples derived from a fossil specimen such as samples for stable isotope analysis, carbon dating etc.
 
 HumanObservation is an appropriate entry for paleobiological occurrences that are observed and recorded but not collected and instead left in the field.
+
+MachineObservation may be appropriate in circumstances similar to HumanObservation but where the recording is automated.
