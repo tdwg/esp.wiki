@@ -3,7 +3,11 @@
 ## URI Identifier
 http://rs.tdwg.org/dwc/terms/basisOfRecord
 ## Comments
-The Darwin Core terms dcterms:type and basisOfRecord together work to define the type of Occurrence recorded. The Darwin Core recommendation for basisOfRecord is to use as a value one of the Darwin Core categories: Occurrence, Organism, MaterialSample, LivingSpecimen, PreservedSpecimen, FossilSpecimen, Event, HumanObservation, MachineObservation, Location, Geological Context, Taxon. Of these, FossilSpecimen, PreservedSpecimen, HumanObservation, MaterialSample are the categories most appropriate to paleobiological use cases.
+The Darwin Core terms dcterms:type and basisOfRecord together work to define the type of Occurrence recorded. 
+
+The Darwin Core recommended best practice is to use as a value one of the Darwin Core categories such as LivingSpecimen, FossilSpecimen, PreservedSpecimen, HumanObservation, MaterialSample.
+
+The Darwin Core Paleo recommended best practice follows Darwin Core, but with the expectation that LivingSpecimen will be seldom applied.
 
 FossilSpecimen is expected to be the most common value entered for basisOfRecord when recording collected fossil specimens.
 
