@@ -1,5 +1,0 @@
-## Status
-
-## Identifier [URI]
-
-## Comments
