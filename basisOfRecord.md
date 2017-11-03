@@ -1,6 +1,6 @@
 ## Status 
 !! UNREVIEWED DRAFT TEXT !! Do not cite or reference until marked as reviewed.
-## URI Identifier
+## Identifier [URI]
 http://rs.tdwg.org/dwc/terms/basisOfRecord
 ## Comments
 The Darwin Core terms dcterms:type and basisOfRecord together work to define the type of Occurrence recorded. 
