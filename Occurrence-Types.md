@@ -1,7 +1,7 @@
 ## Status 
 !! UNREVIEWED DRAFT TEXT !! Do not cite or reference until marked as reviewed.
 ## Identifiers [URI]
-http://purl.org/dc/terms/type
+http://purl.org/dc/terms/type  
 http://rs.tdwg.org/dwc/terms/basisOfRecord
 ## Comments
 The Darwin Core terms dcterms:type and basisOfRecord together work to define the type of Occurrence recorded. The term dcterms:type defines the general nature of the occurrence using the DCMI type vocabulary which includes: PhysicalObject, etc. The basisOfRecord term further refines the type of occurrence using the Dwc categories as described in the term definition. 
